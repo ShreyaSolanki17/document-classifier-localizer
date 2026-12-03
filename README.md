@@ -26,17 +26,17 @@ letter, resume, memo — the original spec's "receipt/ID card/certificate"
 wording doesn't match RVL-CDIP's real 16 classes, so these were chosen
 instead: visually distinct layouts, all well-represented in the dataset).
 800 train / 200 val images per class. Adam, lr=1e-4, early-stopped at
-epoch 10 on val loss. Training uses fixed seed (42) and deterministic CUDA/CuDNN/DataLoader configuration for reproducibility.
+epoch 13 on val loss. Training uses fixed seed (42) and deterministic CUDA/CuDNN/DataLoader configuration for reproducibility.
 
-**Result: 86.2% val accuracy.**
+**Result: 86.0% val accuracy.**
 
 | class   | precision | recall | f1    |
 |---------|-----------|--------|-------|
-| resume  | 0.945     | 0.940  | 0.942 |
-| memo    | 0.926     | 0.870  | 0.897 |
-| invoice | 0.800     | 0.880  | 0.838 |
-| letter  | 0.838     | 0.800  | 0.818 |
-| form    | 0.812     | 0.820  | 0.816 |
+| resume  | 0.920     | 0.920  | 0.920 |
+| memo    | 0.863     | 0.885  | 0.874 |
+| invoice | 0.848     | 0.890  | 0.868 |
+| letter  | 0.873     | 0.790  | 0.829 |
+| form    | 0.799     | 0.815  | 0.807 |
 
 resume and memo are near-perfectly separated (bullet/section layout vs.
 short text block). The confusion concentrates in form/invoice/letter —
